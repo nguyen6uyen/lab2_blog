@@ -1,0 +1,10 @@
+---
+title: "Welcome To My Blog"
+author: "Nguyen Nguyen"
+date: "2026-01-09"
+categories: [news]
+---
+
+This is the first post in a Quarto blog. hello!
+
+![](thumbnail.jpg)

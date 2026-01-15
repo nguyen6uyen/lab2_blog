@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. hello!"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this blog"
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "The association of bubble tea consumption with mental health symptom through data analysis method",
+    "section": "",
+    "text": "Background\nDid you know that when you are in what people normally call “stress”, you usually consume more sweet stuff, like ice cream, candy, or bubble tea. That is the feeling that can also be called “Sugar rush”, which can give you an extra feeling boost after a long, tired day. However, having that in the long term is just not ideal at all, and it can even increase the chances of accidentally developing a mood disorder and can cause higher feelings of anxiety. The reason for that is that sugary food can weaken your body’s ability to deal with stress.\nMany research has been conducted on the relationship between mental health problems and sugary food, but none has been done on Bubble Tea. Therefore, due to the growth of this drink all over the world, a research has been conducted specifically in China, with Chinese young adult from the age of 18 to 29, to see the association between bubble tea consumption and symptoms of anxiety and depression in a sample of 735 people.\n\n\nData Collection\nThe data were collected via a self-report questionnaire on the Tencent Survey platform, and participants were driven by pre-paid monetary incentives to ensure quality.\nThe report asked the participants the frequency of bubble tea consumption (FBTC) per week, and was grouped into 3 different categories:\n\n&lt; 5 cups/week\n5-6 cups/week\n7+ cups/week.\n\nThe reason for this grouping was due to the fact that the mental health scores were stable and no change for under 5 cups per week.\nThe variables to assess the anxiety and depression symptoms were GAD-2 and PHQ-2 continuously. The participants will report how often they feel anxiety or depression during the 2 weeks of research, based on the scale of 0: never, 1: a few days, 2: more than half the days, 3: almost every day. Since there are 2 issues (questions), there will be 6 points in total, and the higher the mean, the more people have symptoms.\nThe research also has the control variables, which are the factors that affect mental health or bubble-tea consumption, including:\n\nAge: 6 groups: 18–19, 20–21, 22–23, 24–25, 26–27, 28–29\nIncome: group-based\nEducation: Junior High School or lower, Senior High School, Junior College, Bachelor’s, Master ’s, or higher\nOccupation\nExercise hours per week: 5 groups: &lt;2, 2–3, 4–5, 6–7, ≥8)\n\n\n\nMethods of data analysis: have 3 steps\n\nPearson and Spearman correlation to explore the relationships among the variables in the data set. The research will examine whether there is a clear pattern or trend (up or down) in the control variables, FBTC, vs. the two scores, GAD-2 and PHQ-2. For example, the research could answer questions like, ” Are people with higher incomes less depressed?\nBinary Logistic Regression model - Making the prediction model using Binary logistic regression to test whether the participants have a symptom (total score &gt;= 3) or do not have the symptom (total score &lt; 3). They will first examine only the FBTC itself, using the 2 scores. Then they will add the control variables to see how adding more factors affects the scores. Moreover, they also have a method called backward stepwise selection, which means basically they will try to add all the possible factors and the computer will remove the unimportant ones, so that after all, we have a good, perfect model.\nPath analysis model - Path analysis was used to explain how FBTC affected mental health. So basically, instead of just seeing the direct effects like having high FBTC cause mental health symptoms, the research also takes into consideration the indirect effects like FBTC connected to other factors like education, which in the end result in mental health symptoms. Overall, it can be concluded that Step 1 basically checks the data itself, Step 2 builds the “data analysis” and predictive model, and Step 3 builds a deeper, more complex model to reveal a deeper (indirect) and more sophisticated relationship among variables. After building the models, they were evaluated using standard fit indices such as CFI and RMSEA to assess whether the models generalized well to the dataset."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "LAB2_BLOG",
+    "section": "",
+    "text": "The association of bubble tea consumption with mental health symptom through data analysis method\n\n\n\nnews\n\nanalysis\n\n\n\n\n\n\n\n\n\nJan 14, 2026\n\n\nNguyen Nguyen\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nJan 9, 2026\n\n\nNguyen Nguyen\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/bubble_tea_research/index.html",
+    "href": "posts/bubble_tea_research/index.html",
+    "title": "The association of bubble tea consumption with mental health symptom through data analysis method",
+    "section": "",
+    "text": "Did you know that when you are in what people normally call “stress”, you usually consume more sweet stuff, like ice cream, candy, or bubble tea. That is the feeling that can also be called “Sugar rush”, which can give you an extra feeling boost after a long, tired day. However, having that in the long term is just not ideal at all, and it can even increase the chances of accidentally developing a mood disorder and can cause higher feelings of anxiety. The reason for that is that sugary food can weaken your body’s ability to deal with stress.\nMany research has been conducted on the relationship between mental health problems and sugary food, but none has been done on Bubble Tea. Therefore, due to the growth of this drink all over the world, a research has been conducted specifically in China, with Chinese young adult from the age of 18 to 29, to see the association between bubble tea consumption and symptoms of anxiety and depression in a sample of 735 people."
+  },
+  {
+    "objectID": "posts/bubble_tea_research/index.html#binary-logistic-regression-analysis",
+    "href": "posts/bubble_tea_research/index.html#binary-logistic-regression-analysis",
+    "title": "The association of bubble tea consumption with mental health symptom through data analysis method",
+    "section": "Binary logistic regression analysis",
+    "text": "Binary logistic regression analysis\n\nSo model0 is the model without control variables, and only FBTC determines whether participants have symptoms. Model 1 is after adding the control variable. Therefore, you can see that for the depression symptom, a significant association with FBTC was recorded even before and after adding the control variable, with both p-values for model0 and model1 smaller than 0.05. However, it is not the same for anxiety, since both the model p-value of Anxiety symptom with FBTC is so much larger than 0.05, so we cannot make an assumption between them."
+  },
+  {
+    "objectID": "posts/bubble_tea_research/index.html#path-analysis",
+    "href": "posts/bubble_tea_research/index.html#path-analysis",
+    "title": "The association of bubble tea consumption with mental health symptom through data analysis method",
+    "section": "Path analysis",
+    "text": "Path analysis\n\nThis shows that FBTC did affect mental health through an indirect factor (which is the control variables). Here we can see that education plays an important role in connecting FBTC with depression, and Education + occupation + exercising also leads to the effect of anxiety. Hence, the binary logistic regression model does a good enough job of seeing the direct link, but for a deeper, more complex, and thorough conclusion, a path analysis model is needed.\n\nConclusion\nBubble tea consumption was related to a higher risk of depression and anxiety in Chinese young adults, even after taking other control variables into account. This research provides some references for the health market and health policymakers, offering warnings. Even though this research conducts a thorough enough experiment, there are still some limitations, such as data collection via self-report.\n\n\nReferences"
+  },
+  {
+    "objectID": "posts/bubble_tea_research/index.html#background",
+    "href": "posts/bubble_tea_research/index.html#background",
+    "title": "The association of bubble tea consumption with mental health symptom through data analysis method",
+    "section": "",
+    "text": "Did you know that when you are in what people normally call “stress”, you usually consume more sweet stuff, like ice cream, candy, or bubble tea. That is the feeling that can also be called “Sugar rush”, which can give you an extra feeling boost after a long, tired day. However, having that in the long term is just not ideal at all, and it can even increase the chances of accidentally developing a mood disorder and can cause higher feelings of anxiety. The reason for that is that sugary food can weaken your body’s ability to deal with stress.\nMany research has been conducted on the relationship between mental health problems and sugary food, but none has been done on Bubble Tea. Therefore, due to the growth of this drink all over the world, a research has been conducted specifically in China, with Chinese young adult from the age of 18 to 29, to see the association between bubble tea consumption and symptoms of anxiety and depression in a sample of 735 people."
+  },
+  {
+    "objectID": "posts/bubble_tea_research/index.html#data-collection",
+    "href": "posts/bubble_tea_research/index.html#data-collection",
+    "title": "The association of bubble tea consumption with mental health symptom through data analysis method",
+    "section": "Data Collection",
+    "text": "Data Collection\nThe data were collected via a self-report questionnaire on the Tencent Survey platform, and participants were driven by pre-paid monetary incentives to ensure quality.\nThe report asked the participants the frequency of bubble tea consumption (FBTC) per week, and was grouped into 3 different categories:\n\n&lt; 5 cups/week\n5-6 cups/week\n7+ cups/week.\n\nThe reason for this grouping was due to the fact that the mental health scores were stable and no change for under 5 cups per week.\nThe variables to assess the anxiety and depression symptoms were GAD-2 and PHQ-2 continuously. The participants will report how often they feel anxiety or depression during the 2 weeks of research, based on the scale of 0: never, 1: a few days, 2: more than half the days, 3: almost every day. Since there are 2 issues (questions), there will be 6 points in total, and the higher the mean, the more people have symptoms.\nThe research also has the control variables, which are the factors that affect mental health or bubble-tea consumption, including:\n\nAge: 6 groups: 18–19, 20–21, 22–23, 24–25, 26–27, 28–29\nIncome: group-based\nEducation: Junior High School or lower, Senior High School, Junior College, Bachelor’s, Master ’s, or higher\nOccupation\nExercise hours per week: 5 groups: &lt;2, 2–3, 4–5, 6–7, ≥8)"
+  },
+  {
+    "objectID": "posts/bubble_tea_research/index.html#methods-of-data-analysis-have-3-steps",
+    "href": "posts/bubble_tea_research/index.html#methods-of-data-analysis-have-3-steps",
+    "title": "The association of bubble tea consumption with mental health symptom through data analysis method",
+    "section": "Methods of data analysis: have 3 steps",
+    "text": "Methods of data analysis: have 3 steps\n\nPearson and Spearman correlation to explore the relationships among the variables in the data set. The research will examine whether there is a clear pattern or trend (up or down) in the control variables, FBTC, vs. the two scores, GAD-2 and PHQ-2. For example, the research could answer questions like, ” Are people with higher incomes less depressed?\nBinary Logistic Regression model - Making the prediction model using Binary logistic regression to test whether the participants have a symptom (total score &gt;= 3) or do not have the symptom (total score &lt; 3). They will first examine only the FBTC itself, using the 2 scores. Then they will add the control variables to see how adding more factors affects the scores. Moreover, they also have a method called backward stepwise selection, which means basically they will try to add all the possible factors and the computer will remove the unimportant ones, so that after all, we have a good, perfect model.\nPath analysis model - Path analysis was used to explain how FBTC affected mental health. So basically, instead of just seeing the direct effects like having high FBTC cause mental health symptoms, the research also takes into consideration the indirect effects like FBTC connected to other factors like education, which in the end result in mental health symptoms. Overall, it can be concluded that Step 1 basically checks the data itself, Step 2 builds the “data analysis” and predictive model, and Step 3 builds a deeper, more complex model to reveal a deeper (indirect) and more sophisticated relationship among variables. After building the models, they were evaluated using standard fit indices such as CFI and RMSEA to assess whether the models generalized well to the dataset."
+  },
+  {
+    "objectID": "posts/bubble_tea_research/index.html#results",
+    "href": "posts/bubble_tea_research/index.html#results",
+    "title": "The association of bubble tea consumption with mental health symptom through data analysis method",
+    "section": "Results",
+    "text": "Results\n\nThis research includes 735 participants, aged 18 to 29, with an average age of 24. 88% of participants have an FBTC of less than 5, and only 3% have an FBTC of 7 or more.\nSome of the general results are that, as FBTC increases, more participants showed depression symptoms. With FBTC smaller than 5, only 15.6% of them have depression, and 13.4% of them have anxiety symptoms. However, with 7 cups or more, 22.7% of them have depression symptoms, and 22.7% have anxiety symptoms, a huge jump of around 10% more.\n\nMoreover, in consideration of other variables and their association with Anxiety and Depression, most variables are statistically significant with a p-value smaller than 0.05 (p-value is a measurement that shows how significant a variable is to the outcome in terms of significance level 0.05; if p &lt; 0.05, it is significant), except age and gender.\n\nBinary logistic regression analysis\n\nSo model0 is the model without control variables, and only FBTC determines whether participants have symptoms. Model 1 is after adding the control variable. Therefore, you can see that for the depression symptom, a significant association with FBTC was recorded even before and after adding the control variable, with both p-values for model0 and model1 smaller than 0.05. However, it is not the same for anxiety, since both the model p-value of Anxiety symptom with FBTC is so much larger than 0.05, so we cannot make an assumption between them.\n\n\nPath analysis\n\nThis shows that FBTC did affect mental health through an indirect factor (which is the control variables). Here we can see that education plays an important role in connecting FBTC with depression, and Education + occupation + exercising also leads to the effect of anxiety. Hence, the binary logistic regression model does a good enough job of seeing the direct link, but for a deeper, more complex, and thorough conclusion, a path analysis model is needed."
+  },
+  {
+    "objectID": "posts/bubble_tea_research/index.html#conclusion",
+    "href": "posts/bubble_tea_research/index.html#conclusion",
+    "title": "The association of bubble tea consumption with mental health symptom through data analysis method",
+    "section": "Conclusion",
+    "text": "Conclusion\nBubble tea consumption was related to a higher risk of depression and anxiety in Chinese young adults, even after taking other control variables into account. This research provides some references for the health market and health policymakers, offering warnings. Even though this research conducts a thorough enough experiment, there are still some limitations, such as data collection via self-report."
+  },
+  {
+    "objectID": "posts/bubble_tea_research/index.html#references",
+    "href": "posts/bubble_tea_research/index.html#references",
+    "title": "The association of bubble tea consumption with mental health symptom through data analysis method",
+    "section": "References",
+    "text": "References\n[1] Yongzhong Wu, Yikuan Lu, Guie Xie ScienceDirect Study\n[2] Sara Lindberg Healthline Article"
+  }
+]
